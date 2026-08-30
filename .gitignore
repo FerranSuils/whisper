@@ -1,0 +1,23 @@
+# Entorno Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Modelos descargados (no hay ninguno en el repo hoy, por si se cachean aquí)
+*.pt
+*.pth
+*.bin
+*.ckpt
+
+# Entorno y SO
+.env
+.env.*
+.DS_Store
